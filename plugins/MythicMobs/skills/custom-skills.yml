@@ -1,0 +1,187 @@
+BossSpawnEffect:
+  Skills:
+    - effect:particles{p=explosion;amount=1} @self
+    - sound{s=entity.ender_dragon.growl;v=1;p=1} @PlayersInRadius{r=20}
+    - message{m="&6A powerful creature has appeared nearby!"} @PlayersInRadius{r=20}
+
+BanditRush:
+  Skills:
+    - potion{type=SPEED;duration=40;level=2} @self
+    - leap{velocity=250} @target
+
+Shockwave:
+  Skills:
+    - effect:particles{p=explosion;amount=8;hS=1.2;vS=0.3} @self
+    - sound{s=entity.generic.explode;v=1;p=1} @self
+    - damage{a=6} @PlayersInRadius{r=4}
+    - throw{velocity=2;velocityY=0.6} @PlayersInRadius{r=4}
+
+RootSlam:
+  Skills:
+    - effect:particles{p=block_crack;m=oak_log;amount=40;hS=1;vS=0.5} @target
+    - damage{a=8} @target
+    - potion{type=SLOW;duration=60;level=3} @target
+
+NaturePulse:
+  Skills:
+    - effect:particles{p=happy_villager;amount=50;hS=1.5;vS=0.5} @self
+    - damage{a=5} @PlayersInRadius{r=5}
+    - potion{type=POISON;duration=40;level=1} @PlayersInRadius{r=5}
+
+HowlBuff:
+  Skills:
+    - sound{s=entity.wolf.howl;v=1;p=1} @self
+    - potion{type=SPEED;duration=120;level=2} @self
+    - potion{type=INCREASE_DAMAGE;duration=120;level=1} @self
+
+PounceStrike:
+  Skills:
+    - leap{velocity=320} @target
+    - damage{a=8} @target
+
+IceNova:
+  Skills:
+    - effect:particles{p=snowflake;amount=70;hS=1.5;vS=0.5;speed=0.01} @self
+    - sound{s=block.glass.break;v=1;p=0.8} @PlayersInRadius{r=12}
+    - damage{a=6} @PlayersInRadius{r=6}
+    - potion{type=SLOW;duration=80;level=2} @PlayersInRadius{r=6}
+
+LightningShot:
+  Skills:
+    - effect:particles{p=electric_spark;amount=25;hS=0.2;vS=0.2} @target
+    - damage{a=7} @target
+    - potion{type=WEAKNESS;duration=40;level=1} @target
+
+WindStep:
+  Skills:
+    - potion{type=SPEED;duration=80;level=2} @self
+    - effect:particles{p=cloud;amount=25;hS=0.5;vS=0.2} @self
+
+FlameBurst:
+  Skills:
+    - effect:particles{p=lava;amount=25;hS=0.5;vS=0.5} @target
+    - sound{s=entity.generic.explode;v=1;p=1} @target
+    - damage{a=9} @target
+    - ignite{ticks=80} @target
+
+HeatWave:
+  Skills:
+    - effect:particles{p=flame;amount=60;hS=1.5;vS=0.5} @self
+    - damage{a=6} @PlayersInRadius{r=5}
+    - ignite{ticks=60} @PlayersInRadius{r=5}
+
+PoisonCloud:
+  Skills:
+    - effect:particles{p=spore_blossom_air;amount=60;hS=1.3;vS=0.5} @target
+    - damage{a=4} @PlayersInRadius{r=4;t=@target}
+    - potion{type=POISON;duration=80;level=1} @PlayersInRadius{r=4;t=@target}
+
+DarkBolt:
+  Skills:
+    - effect:particles{p=smoke;amount=35;hS=0.4;vS=0.4} @target
+    - damage{a=8} @target
+    - potion{type=WEAKNESS;duration=80;level=1} @target
+    - sound{s=entity.wither.shoot;v=1;p=1} @target
+
+ToxicSlam:
+  Skills:
+    - effect:particles{p=slime;amount=60;hS=1.3;vS=0.4} @self
+    - damage{a=7} @PlayersInRadius{r=5}
+    - potion{type=POISON;duration=60;level=1} @PlayersInRadius{r=5}
+
+SandBurst:
+  Skills:
+    - effect:particles{p=falling_dust;m=sand;amount=50;hS=1.2;vS=0.4} @target
+    - damage{a=7} @target
+    - potion{type=BLINDNESS;duration=40;level=1} @target
+
+WitherCut:
+  Skills:
+    - damage{a=7} @target
+    - potion{type=WITHER;duration=60;level=1} @target
+
+BurrowStrike:
+  Skills:
+    - potion{type=SPEED;duration=30;level=3} @self
+    - leap{velocity=300} @target
+    - damage{a=8} @target
+
+VineTrap:
+  Skills:
+    - effect:particles{p=happy_villager;amount=40;hS=0.8;vS=0.5} @target
+    - damage{a=6} @target
+    - potion{type=SLOW;duration=100;level=2} @target
+
+RockCrash:
+  Skills:
+    - effect:particles{p=block;m=stone;amount=50;hS=1.2;vS=0.5} @target
+    - damage{a=9} @PlayersInRadius{r=4;t=@target}
+    - throw{velocity=2;velocityY=0.5} @PlayersInRadius{r=4;t=@target}
+
+ShadowStep:
+  Skills:
+    - effect:particles{p=smoke;amount=30;hS=0.6;vS=0.2} @self
+    - teleport @target
+    - damage{a=8} @target
+
+FireAura:
+  Skills:
+    - effect:particles{p=flame;amount=40;hS=1.2;vS=0.5;speed=0.02} @self
+    - damage{a=5} @PlayersInRadius{r=4}
+    - ignite{ticks=60} @PlayersInRadius{r=4}
+
+MeteorCall:
+  Skills:
+    - message{m="&cThe Ember Lord calls down fire from the sky!"} @PlayersInRadius{r=25}
+    - effect:particles{p=flame;amount=80;hS=1.5;vS=1} @target
+    - damage{a=10} @PlayersInRadius{r=4;t=@target}
+    - ignite{ticks=100} @PlayersInRadius{r=4;t=@target}
+
+FirePhase2:
+  Skills:
+    - message{m="&c&lEmber Lord enters Phase 2!"} @PlayersInRadius{r=25}
+    - potion{type=INCREASE_DAMAGE;duration=200;level=2} @self
+    - potion{type=SPEED;duration=200;level=1} @self
+    - effect:particles{p=flame;amount=80;hS=1.5;vS=1} @self
+
+FreezeShot:
+  Skills:
+    - damage{a=7} @target
+    - potion{type=SLOW;duration=60;level=2} @target
+    - effect:particles{p=item_snowball;amount=20;hS=0.3;vS=0.3} @target
+
+BlizzardField:
+  Skills:
+    - message{m="&bThe Frost Tyrant summons a blizzard!"} @PlayersInRadius{r=25}
+    - effect:particles{p=snowflake;amount=100;hS=2;vS=0.6} @self
+    - damage{a=7} @PlayersInRadius{r=6}
+    - potion{type=SLOW;duration=100;level=2} @PlayersInRadius{r=6}
+
+IcePhase2:
+  Skills:
+    - message{m="&b&lFrost Tyrant enters Frozen Wrath!"} @PlayersInRadius{r=25}
+    - potion{type=SPEED;duration=200;level=1} @self
+    - potion{type=DAMAGE_RESISTANCE;duration=200;level=1} @self
+    - skill{s=IceNova} @self
+
+SummonRotters:
+  Skills:
+    - message{m="&2Swamp Behemoth summons swamp rotters!"} @PlayersInRadius{r=25}
+    - summon{type=SwampRotter;amount=3;radius=3} @self
+
+StoneSkin:
+  Skills:
+    - message{m="&7Peak Titan hardens its stone armor!"} @PlayersInRadius{r=25}
+    - potion{type=DAMAGE_RESISTANCE;duration=240;level=2} @self
+
+SummonWolves:
+  Skills:
+    - message{m="&7Moonfang calls the pack!"} @PlayersInRadius{r=25}
+    - summon{type=AlphaWolf;amount=2;radius=3} @self
+
+DeathPhase:
+  Skills:
+    - message{m="&5&lFallen Champion enters Death Phase!"} @PlayersInRadius{r=25}
+    - potion{type=INCREASE_DAMAGE;duration=220;level=2} @self
+    - potion{type=DAMAGE_RESISTANCE;duration=220;level=1} @self
+    - skill{s=ShadowStep} @target

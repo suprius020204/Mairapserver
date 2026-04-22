@@ -1,0 +1,16 @@
+BOOK_OF_STRENGTH:
+  base:
+    material: BOOK
+    name: §cBook of Strength
+    lore:
+      - §7Sẽ cho bạn chỉ số ngay cả khi
+      - §7để trong §9túi đồ§7!
+    tier: RARE
+    projectile-damage: 15.0
+    physical-damage: 10.0
+    magic-damage: 10.0
+    weapon-damage: 10.0
+    damage-reduction: 5.0
+    required-class:
+      - Warrior
+    required-level: 15.0

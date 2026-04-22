@@ -1,0 +1,24 @@
+Configuration:
+  MobDrops:
+    DefaultDropMethod: VANILLA
+    DoLootsplosionByDefault: false
+    DoHologramNameByDefault: false
+    DoItemGlowByDefault: false
+    DoItemBeamByDefault: false
+    DoItemVFXByDefault: false
+    DefaultItemVFX:
+      Material: POTION
+      Model: 1
+    DoPerPlayerDropsByDefault: false
+    DoClientsideDropsByDefault: false
+    MinimumDamagePercentForDrops: 1%
+    DefaultDeathHologram: []
+    DefaultLeaderboardTimeout: 6000
+    DefaultDeathChatMessage: []
+  MobEggs:
+    Material: PIG_SPAWN_EGG
+    DefaultDisplay: Trứng Triệu Hồi <mob.name>
+    DefaultLore:
+    - <dark_gray>Một quả trứng thần thoại có thể</dark_gray>
+    - <dark_gray>được sử dụng để gọi ra</dark_gray>
+    - <dark_gray><mob.name></dark_gray>

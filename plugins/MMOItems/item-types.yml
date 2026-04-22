@@ -1,0 +1,571 @@
+SWORD:
+    display: IRON_SWORD:0
+    name: 'Kiếm'
+    hide-in-game: false
+    unident-item:
+        name: '&f#prefix#Kiếm chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    on-attack: slashing_attack_effect
+
+DAGGER:
+    display: STONE_SWORD
+    name: 'Dao găm'
+    unident-item:
+        name: '&f#prefix#Dao găm chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    on-attack: piercing_attack_effect
+
+SPEAR:
+    display: TRIDENT
+    name: 'Thương'
+    unident-item:
+        name: '&f#prefix#Thương chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    on-attack: piercing_attack_effect
+
+HAMMER:
+    display: IRON_AXE
+    name: 'Búa'
+    unident-item:
+        name: '&f#prefix#Búa chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    on-attack: blunt_attack_effect
+
+GAUNTLET:
+    display: IRON_SHOVEL
+    name: 'Găng tay'
+    unident-item:
+        name: '&f#prefix#Găng tay chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    on-attack: blunt_attack_effect
+    on-entity-interact: gauntlet_special_attack
+
+WHIP:
+    display: LEAD
+    name: 'Roi'
+    unident-item:
+        name: '&f#prefix#Roi chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    disable-melee-attacks: true
+    on-left-click: whip_attack
+    on-attack: slashing_attack_effect
+
+STAFF:
+    display: DIAMOND_HOE
+    name: 'Trượng'
+    unident-item:
+        name: '&f#prefix#Trượng chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    disable-melee-attacks: true
+    on-left-click: staff_default
+    attack-cooldown-key: "staff"
+    on-entity-interact: staff_special_attack
+
+BOW:
+    display: BOW
+    name: 'Cung'
+    unident-item:
+        name: '&f#prefix#Cung chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    disable-melee-attacks: true
+
+CROSSBOW:
+    display: WOODEN_PICKAXE
+    name: 'Nỏ'
+    unident-item:
+        name: '&f#prefix#Nỏ chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    disable-melee-attacks: true
+    on-right-click: crossbow_attack
+
+MUSKET:
+    display: IRON_HORSE_ARMOR
+    name: 'Súng kíp'
+    unident-item:
+        name: '&f#prefix#Súng kíp chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    disable-melee-attacks: true
+
+LUTE:
+    display: NAME_TAG
+    name: 'Đàn Lute'
+    unident-item:
+        name: '&f#prefix#Đàn Lute chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    disable-melee-attacks: true
+
+CATALYST:
+    display: PRISMARINE_SHARD
+    name: 'Xúc tác'
+    unident-item:
+        name: '&f#prefix#Xúc tác chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+
+OFF_CATALYST:
+    display: PRISMARINE_CRYSTALS
+    name: 'Xúc tác (Tay phụ)'
+    unident-item:
+        name: '&f#prefix#Xúc tác chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+
+MAIN_CATALYST:
+    display: PRISMARINE_CRYSTALS
+    name: 'Xúc tác (Tay chính)'
+    unident-item:
+        name: '&f#prefix#Xúc tác chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+
+ORNAMENT:
+    display: GOLD_NUGGET
+    name: 'Phụ kiện'
+    unident-item:
+        name: '&f#prefix#Phụ kiện chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+
+ACCESSORY:
+    display: DIAMOND
+    name: 'Trang sức'
+    unident-item:
+        name: '&f#prefix#Trang sức chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+
+ARMOR:
+    display: IRON_CHESTPLATE
+    name: 'Giáp'
+    unident-item:
+        name: '&f#prefix#Giáp chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+
+TOOL:
+    display: IRON_PICKAXE
+    name: 'Công cụ'
+    unident-item:
+        name: '&f#prefix#Công cụ chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+
+CONSUMABLE:
+    display: APPLE
+    name: 'Vật phẩm tiêu thụ'
+    unident-item:
+        name: '&f#prefix#Vật phẩm tiêu thụ chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+
+MISCELLANEOUS:
+    display: WATER_BUCKET
+    name: 'Vật phẩm khác'
+    unident-item:
+        name: '&f#prefix#Vật phẩm khác chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+
+SKIN:
+    display: LEATHER
+    name: 'Giao diện'
+    unident-item:
+        name: '&f#prefix#Giao diện chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+
+GEM_STONE:
+    display: EMERALD
+    name: 'Đá quý'
+    unident-item:
+        name: '&f#prefix#Đá quý chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+
+BLOCK:
+    display: STONE:0
+    name: 'Khối'
+    unident-item:
+        name: '&f#prefix#Khối chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+
+GREATSWORD:
+    display: DIAMOND_SWORD
+    name: 'Đại kiếm'
+    parent: 'SWORD'
+    unident-item:
+        name: '&f#prefix#Đại kiếm chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    on-attack: slashing_attack_effect
+
+LONG_SWORD:
+    display: STONE_SWORD
+    name: 'Trường kiếm'
+    parent: 'SWORD'
+    unident-item:
+        name: '&f#prefix#Trường kiếm chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    on-attack: slashing_attack_effect
+
+KATANA:
+    display: IRON_SWORD
+    name: 'Katana'
+    parent: 'SWORD'
+    unident-item:
+        name: '&f#prefix#Katana chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    on-attack: slashing_attack_effect
+
+THRUSTING_SWORD:
+    display: GOLDEN_SWORD
+    name: 'Kiếm đâm'
+    parent: 'DAGGER'
+    unident-item:
+        name: '&f#prefix#Kiếm đâm chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    on-attack: piercing_attack_effect
+
+AXE:
+    display: STONE_AXE
+    name: 'Rìu'
+    parent: 'SWORD'
+    unident-item:
+        name: '&f#prefix#Rìu chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    on-attack: slashing_attack_effect
+
+GREATAXE:
+    display: DIAMOND_AXE
+    name: 'Đại rìu'
+    parent: 'SWORD'
+    unident-item:
+        name: '&f#prefix#Đại rìu chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    on-attack: slashing_attack_effect
+
+HALBERD:
+    display: IRON_AXE
+    name: 'Trường rìu'
+    parent: 'SWORD'
+    unident-item:
+        name: '&f#prefix#Trường rìu chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    on-attack: blunt_attack_effect
+
+LANCE:
+    display: STICK
+    name: 'Thương kỵ binh'
+    parent: 'SPEAR'
+    unident-item:
+        name: '&f#prefix#Thương kỵ binh chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    on-attack: piercing_attack_effect
+
+GREATHAMMER:
+    display: DIAMOND_AXE
+    name: 'Đại búa'
+    parent: 'HAMMER'
+    unident-item:
+        name: '&f#prefix#Đại búa chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    on-attack: blunt_attack_effect
+
+GREATSTAFF:
+    display: DIAMOND_HOE
+    name: 'Đại trượng'
+    parent: 'HAMMER'
+    unident-item:
+        name: '&f#prefix#Đại trượng chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    on-attack: blunt_attack_effect
+
+STAVE:
+    display: IRON_HOE
+    name: 'Gậy'
+    parent: 'HAMMER'
+    unident-item:
+        name: '&f#prefix#Gậy chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    on-attack: blunt_attack_effect
+
+TOME:
+    display: BOOK
+    name: 'Sách phép'
+    parent: 'CATALYST'
+    unident-item:
+        name: '&f#prefix#Sách phép chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+
+TALISMAN:
+    display: TOTEM_OF_UNDYING
+    name: 'Bùa hộ mệnh'
+    parent: 'CATALYST'
+    unident-item:
+        name: '&f#prefix#Bùa hộ mệnh chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+
+WAND:
+    display: STICK
+    name: 'Đũa phép'
+    parent: 'STAFF'
+    unident-item:
+        name: '&f#prefix#Đũa phép chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    disable-melee-attacks: true
+    on-left-click: staff_default
+    attack-cooldown-key: "staff"
+    on-entity-interact: staff_special_attack
+
+GREATBOW:
+    display: BOW
+    name: 'Đại cung'
+    parent: 'BOW'
+    unident-item:
+        name: '&f#prefix#Đại cung chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+    disable-melee-attacks: true
+
+SHIELD:
+    display: SHIELD
+    name: 'Khiên'
+    parent: CATALYST
+    unident-item:
+        name: '&f#prefix#Khiên chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'
+
+MATERIAL:
+    display: PAPER
+    name: 'Nguyên liệu'
+    parent: 'MISCELLANEOUS'
+    unident-item:
+        name: '&f#prefix#Nguyên liệu chưa xác định'
+        lore:
+        - '&7Vật phẩm này chưa được xác định. Tôi phải'
+        - '&7tìm cách để xác định nó!'
+        - '{tier}'
+        - '{tier}&8Thông tin vật phẩm:'
+        - '{range}&8- &7Phạm vi cấp độ: &e#range#'
+        - '{tier}&8- &7Cấp độ vật phẩm: #prefix##tier#'

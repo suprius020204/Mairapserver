@@ -1,0 +1,90 @@
+uuid: cd18ef9a-5b14-3e92-b49e-3d411ec3f575
+skills:
+  auraskills/fishing:
+    level: 0
+    xp: 0.0
+  auraskills/defense:
+    level: 2
+    xp: 48.64818215370177
+  auraskills/fighting:
+    level: 1
+    xp: 101.04999999999995
+  auraskills/excavation:
+    level: 0
+    xp: 75.6
+  auraskills/agility:
+    level: 4
+    xp: 2.7229600000003984
+  auraskills/archery:
+    level: 0
+    xp: 0.0
+  auraskills/farming:
+    level: 1
+    xp: 71.0
+  auraskills/mining:
+    level: 3
+    xp: 614.6300000000023
+  auraskills/enchanting:
+    level: 0
+    xp: 0.0
+  auraskills/alchemy:
+    level: 0
+    xp: 0.0
+  auraskills/foraging:
+    level: 2
+    xp: 119.1999999999999
+mana: 24.0
+action_bar:
+  idle: true
+stat_modifiers:
+  '0':
+    name: mmoitems_TOUGHNESS
+    stat: auraskills/toughness
+    operation: ADD
+    value: 0.0
+  '1':
+    name: mmoitems_STRENGTH
+    stat: auraskills/strength
+    operation: ADD
+    value: 0.0
+  '2':
+    name: mmoitems_WISDOM
+    stat: auraskills/wisdom
+    operation: ADD
+    value: 0.0
+  '3':
+    name: mmoitems_REGENERATION
+    stat: auraskills/regeneration
+    operation: ADD
+    value: 0.0
+  '4':
+    name: mmoitems_CRIT_CHANCE
+    stat: auraskills/crit_chance
+    operation: ADD
+    value: 0.0
+  '5':
+    name: mmoitems_SPEED
+    stat: auraskills/speed
+    operation: ADD
+    value: 0.0
+  '6':
+    name: mmoitems_CRIT_DAMAGE
+    stat: auraskills/crit_damage
+    operation: ADD
+    value: 0.0
+  '7':
+    name: mmoitems_LUCK
+    stat: auraskills/luck
+    operation: ADD
+    value: 0.0
+  '8':
+    name: mmoitems_HEALTH
+    stat: auraskills/health
+    operation: ADD
+    value: 0.0
+trait_modifiers:
+  '0':
+    name: mmoitems_max_mana
+    trait: auraskills/max_mana
+    operation: ADD
+    value: 0.0

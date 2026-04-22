@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>pl.syntaxdevteam</groupId>
+  <artifactId>core</artifactId>
+  <version>1.2.6</version>
+  <name>SyntaxCore</name>
+  <description>SyntaxCore – lekka biblioteka narzędziowa dla pluginów SyntaxDevTeam - Paper (1.20.6–1.21.10).</description>
+  <url>https://github.com/SyntaxDevTeam/SyntaxCore</url>
+  <licenses>
+    <license>
+      <name>MIT License</name>
+      <url>https://opensource.org/licenses/MIT</url>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <id>WieszczY85</id>
+      <name>WieszczY</name>
+    </developer>
+  </developers>
+</project>

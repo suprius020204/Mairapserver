@@ -1,0 +1,429 @@
+################################################################
+#
+# Các chỉ số cố định (Hard-coded stats)
+#
+################################################################
+
+ATTACK_DAMAGE:
+  Enabled: false
+  AlwaysActive: false
+  Display: 'Sát thương'
+  Formatting:
+    Additive: '+<value> Sát thương'
+    Multiply: '+<value> Sát thương'
+    Compound: 'x<value> Sát thương'
+  BaseValue: 1
+
+ATTACK_SPEED:
+  Enabled: false
+  Display: 'Tốc độ Đánh'
+  Formatting:
+    Additive: '+<value> Tốc độ Đánh'
+    Multiply: '+<value> Tốc độ Đánh'
+    Compound: 'x<value> Tốc độ Đánh'
+  BaseValue: 4.0
+
+BONUS_DAMAGE:
+  Enabled: false
+  Display: 'Sát thương Cộng thêm'
+  Formatting:
+    Additive: '+<value> Sát thương Cộng thêm'
+    Multiply: '+<value> Sát thương Cộng thêm'
+    Compound: 'x<value> Sát thương Cộng thêm'
+  BaseValue: 0
+
+CRITICAL_STRIKE_CHANCE:
+  Enabled: false
+  Display: 'Chí mạng'
+  Formatting:
+    Additive: '+<value> Chí mạng'
+    Multiply: '+<value> Chí mạng'
+    Compound: 'x<value> Chí mạng'
+  BaseValue: 0
+  MinValue: 0
+  Skills:
+    - particles{p=crit;a=50;hS=1;y=1;s=1} @trigger
+
+CRITICAL_STRIKE_DAMAGE:
+  Enabled: false
+  Display: 'Sát thương Chí mạng'
+  Formatting:
+    Additive: '+<value> Sát thương Chí mạng'
+    Multiply: '+<value> Sát thương Chí mạng'
+    Compound: 'x<value> Sát thương Chí mạng'
+  BaseValue: 1
+
+CRITICAL_STRIKE_RESILIENCE:
+  Enabled: false
+  Display: 'Kháng Bạo kích'
+  Formatting:
+    Additive: '+<value> Kháng Bạo kích'
+    Multiply: '+<value> Kháng Bạo kích'
+    Compound: 'x<value> Kháng Bạo kích'
+  BaseValue: 0
+
+DAMAGE_REDUCTION:
+  Enabled: false
+  Display: 'Giảm Sát thương'
+  Formatting:
+    Additive: '+<value> Giảm Sát thương'
+    Multiply: '+<value> Giảm Sát thương'
+    Compound: 'x<value> Giảm Sát thương'
+  BaseValue: 0
+
+DEFENSE:
+  Enabled: false
+  Display: 'Phòng thủ'
+  Formatting:
+    Additive: '+<value> Phòng thủ'
+    Multiply: '+<value> Phòng thủ'
+    Compound: 'x<value> Phòng thủ'
+  BaseValue: 0
+
+DODGE_CHANCE:
+  Enabled: false
+  Display: 'Né tránh'
+  Formatting:
+    Additive: '+<value> Tỉ lệ Né tránh'
+    Multiply: '+<value> Tỉ lệ Né tránh'
+    Compound: 'x<value> Tỉ lệ Né tránh'
+  BaseValue: 0
+  Skills: []
+
+DODGE_NEGATION:
+  Enabled: false
+  Display: 'Chính xác'
+  Formatting:
+    Additive: '+<value> Chính xác'
+    Multiply: '+<value> Chính xác'
+    Compound: 'x<value> Chính xác'
+  BaseValue: 0
+
+HEALTH:
+  Enabled: false
+  Display: 'Sinh lực'
+  Formatting:
+    Additive: '+<value> Sinh lực'
+    Multiply: '+<value> Sinh lực'
+    Compound: 'x<value> Sinh lực'
+  BaseValue: 20
+  MinValue: 1
+
+HEALTH_REGENERATION:
+  Enabled: false
+  Display: 'Hồi phục Sinh lực'
+  Formatting:
+    Additive: '+<value> Hồi phục Sinh lực'
+    Multiply: '+<value> Hồi phục Sinh lực'
+    Compound: 'x<value> Hồi phục Sinh lực'
+  BaseValue: 0
+  MaxValue: 1000000
+  MinValue: 0
+  Frequency: 60
+
+LIFESTEAL_CHANCE:
+  Enabled: false
+  Display: 'Tỉ lệ Hút máu'
+  Formatting:
+    Additive: '+<value> Tỉ lệ Hút máu'
+    Multiply: '+<value> Tỉ lệ Hút máu'
+    Compound: 'x<value> Tỉ lệ Hút máu'
+  BaseValue: 0
+
+LIFESTEAL_POWER:
+  Enabled: true
+  Display: 'Hiệu suất Hút máu'
+  Formatting:
+    Additive: '+<value> Hiệu suất Hút máu'
+    Multiply: '+<value> Hiệu suất Hút máu'
+    Compound: 'x<value> Hiệu suất Hút máu'
+  BaseValue: 0.1
+
+MOVEMENT_SPEED:
+  Enabled: false
+  Display: 'Tốc độ Di chuyển'
+  Formatting:
+    Additive: '+<value> Tốc độ Di chuyển'
+    Multiply: '+<value>% Tốc độ Di chuyển'
+    Compound: 'x<value>% Tốc độ Di chuyển'
+  ParentStats:
+    - SPEED
+  Formula: '0.2 + (0.2 / (1 + e^(-0.005 * (SPD - 1000))))'
+
+PARRY_CHANCE:
+  Enabled: false
+  Display: 'Tỉ lệ Đỡ đòn'
+  BaseValue: 0
+  Priority: 0
+  Formatting:
+    Additive: '+<value> Tỉ lệ Đỡ đòn'
+    Multiply: '+<value> Tỉ lệ Đỡ đòn'
+    Compound: 'x<value> Tỉ lệ Đỡ đòn'
+  FrontAngle: 180
+  UsableMaterials:
+    - WOODEN_SWORD
+    - STONE_SWORD
+    - GOLDEN_SWORD
+    - IRON_SWORD
+    - DIAMOND_SWORD
+    - NETHERITE_SWORD
+  Skills: []
+
+PARRY_NEGATION:
+  Enabled: false
+  Display: 'Độ Tinh thông'
+  Formatting:
+    Additive: '+<value> Độ Tinh thông'
+    Multiply: '+<value> Độ Tinh thông'
+    Compound: 'x<value> Độ Tinh thông'
+  BaseValue: 0
+
+PARRY_POWER:
+  Enabled: false
+  Display: 'Hiệu suất Đỡ đòn'
+  BaseValue: 0.5
+  Formatting:
+    Additive: '+<value> Hiệu suất Đỡ đòn'
+    Multiply: '+<value> Hiệu suất Đỡ đòn'
+    Compound: 'x<value> Hiệu suất Đỡ đòn'
+
+PARRY_COUNTERATTACK:
+  Enabled: false
+  Display: 'Phản công Đỡ đòn'
+  BaseValue: 1
+  Formatting:
+    Additive: '+<value> Phản công Đỡ đòn'
+    Multiply: '+<value> Phản công Đỡ đòn'
+    Compound: 'x<value> Phản công Đỡ đòn'
+
+ARMOR:
+  Enabled: false
+  Display: 'Giáp'
+  Formatting:
+    Additive: '+<value> Giáp'
+    Multiply: '+<value> Giáp'
+    Compound: 'x<value> Giáp'
+  BaseValue: 0
+
+ARMOR_TOUGHNESS:
+    Enabled: false
+    Display: 'Độ cứng Giáp'
+    Formatting:
+        Additive: '+<value> Độ cứng Giáp'
+        Multiply: '+<value> Độ cứng Giáp'
+        Compound: 'x<value> Độ cứng Giáp'
+    BaseValue: 0
+
+BURNING_TIME:
+  Enabled: false
+  Display: 'Thời gian Thiêu đốt'
+  Formatting:
+    Additive: '+<value> Thời gian Thiêu đốt'
+    Multiply: '+<value> Thời gian Thiêu đốt'
+    Compound: 'x<value> Thời gian Thiêu đốt'
+  BaseValue: 0
+
+EXPLOSION_KNOCKBACK_RESISTANCE:
+    Enabled: false
+    Display: 'Kháng Bật lùi do Nổ'
+    Formatting:
+        Additive: '+<value> Kháng Bật lùi do Nổ'
+        Multiply: '+<value> Kháng Bật lùi do Nổ'
+        Compound: 'x<value> Kháng Bật lùi do Nổ'
+    BaseValue: 0
+
+FALL_DAMAGE_MULTIPLIER:
+    Enabled: false
+    Display: 'Hệ số Sát thương Rơi'
+    Formatting:
+        Additive: '+<value> Hệ số Sát thương Rơi'
+        Multiply: '+<value> Hệ số Sát thương Rơi'
+        Compound: 'x<value> Hệ số Sát thương Rơi'
+    BaseValue: 1
+
+GRAVITY:
+    Enabled: false
+    Display: 'Trọng lực'
+    Formatting:
+        Additive: '+<value> Trọng lực'
+        Multiply: '+<value> Trọng lực'
+        Compound: 'x<value> Trọng lực'
+    BaseValue: 0
+
+JUMP_STRENGTH:
+    Enabled: false
+    Display: 'Sức mạnh Bật nhảy'
+    Formatting:
+        Additive: '+<value> Sức mạnh Bật nhảy'
+        Multiply: '+<value> Sức mạnh Bật nhảy'
+        Compound: 'x<value> Sức mạnh Bật nhảy'
+    BaseValue: 0
+
+KNOCKBACK_RESISTANCE:
+    Enabled: false
+    Display: 'Kháng Bật lùi'
+    Formatting:
+        Additive: '+<value> Kháng Bật lùi'
+        Multiply: '+<value> Kháng Bật lùi'
+        Compound: 'x<value> Kháng Bật lùi'
+    BaseValue: 0
+
+MOVEMENT_EFFICIENCY:
+    Enabled: false
+    Display: 'Hiệu suất Di chuyển'
+    Formatting:
+        Additive: '+<value> Hiệu suất Di chuyển'
+        Multiply: '+<value> Hiệu suất Di chuyển'
+        Compound: 'x<value> Hiệu suất Di chuyển'
+    BaseValue: 0
+
+OXYGEN_BONUS:
+    Enabled: false
+    Display: 'Oxy Cộng thêm'
+    Formatting:
+        Additive: '+<value> Oxy Cộng thêm'
+        Multiply: '+<value> Oxy Cộng thêm'
+        Compound: 'x<value> Oxy Cộng thêm'
+    BaseValue: 0
+
+SAFE_FALL_DISTANCE:
+    Enabled: false
+    Display: 'Khoảng cách Rơi An toàn'
+    Formatting:
+        Additive: '+<value> Khoảng cách Rơi An toàn'
+        Multiply: '+<value> Khoảng cách Rơi An toàn'
+        Compound: 'x<value> Khoảng cách Rơi An toàn'
+    BaseValue: 0
+
+SNEAKING_SPEED:
+    Enabled: false
+    Display: 'Tốc độ Đi lén'
+    Formatting:
+        Additive: '+<value> Tốc độ Đi lén'
+        Multiply: '+<value> Tốc độ Đi lén'
+        Compound: 'x<value> Tốc độ Đi lén'
+    BaseValue: 0
+
+STEP_HEIGHT:
+    Enabled: false
+    Display: 'Độ cao Bước chân'
+    Formatting:
+        Additive: '+<value> Độ cao Bước chân'
+        Multiply: '+<value> Độ cao Bước chân'
+        Compound: 'x<value> Độ cao Bước chân'
+    BaseValue: 0
+
+WATER_MOVEMENT_EFFICIENCY:
+    Enabled: false
+    Display: 'Hiệu suất Bơi lội'
+    Formatting:
+        Additive: '+<value> Hiệu suất Bơi lội'
+        Multiply: '+<value> Hiệu suất Bơi lội'
+        Compound: 'x<value> Hiệu suất Bơi lội'
+    BaseValue: 0
+################################################################
+#
+# Ví dụ các chỉ số tùy chỉnh (Custom Stats)
+#
+################################################################
+
+ARMOR_GENERIC:
+  Enabled: false
+  Type: DAMAGE_MODIFIER
+  Triggers:
+    - DAMAGED
+  ExecutionPoint: PRE
+  Display: 'Giáp Cơ bản'
+  DamageFormula: 'd - v'
+  BaseValue: 0
+  Formatting:
+    Additive: '+<value> Giáp Cơ bản'
+    Multiply: '+<value> Giáp Cơ bản'
+    Compound: 'x<value> Giáp Cơ bản'
+
+ARMOR_BLUNT:
+  Enabled: false
+  Type: DAMAGE_MODIFIER
+  Triggers:
+    - DAMAGED
+  ExecutionPoint: PRE
+  Display: 'Kháng Sát thương Đập'
+  DamageType: BLUNT
+  DamageFormula: 'd - v'
+  BaseValue: 0
+  Formatting:
+    Additive: '+<value> Kháng Sát thương Đập'
+    Multiply: '+<value> Kháng Sát thương Đập'
+    Compound: 'x<value> Kháng Sát thương Đập'
+
+ARMOR_SHARP:
+  Enabled: false
+  Type: DAMAGE_MODIFIER
+  Triggers:
+    - DAMAGED
+  ExecutionPoint: PRE
+  Display: 'Kháng Sát thương Chém'
+  DamageType: SHARP
+  DamageFormula: 'd - v'
+  BaseValue: 0
+  Formatting:
+    Additive: '+<value> Kháng Sát thương Chém'
+    Multiply: '+<value> Kháng Sát thương Chém'
+    Compound: 'x<value> Kháng Sát thương Chém'
+
+DAMAGE_BLUNT:
+  Enabled: false
+  Type: DAMAGE_BONUS
+  Priority: 1
+  Triggers:
+    - ATTACK
+  ExecutionPoint: PRE
+  Display: 'Sát thương Đập'
+  DamageType: BLUNT
+  BaseValue: 0
+  Formatting:
+    Additive: '+<value> Sát thương Đập'
+    Multiply: '+<value> Sát thương Đập'
+    Compound: 'x<value> Sát thương Đập'
+
+DAMAGE_SHARP:
+  Enabled: false
+  Type: DAMAGE_BONUS
+  Priority: 2
+  Triggers:
+    - ATTACK
+  ExecutionPoint: PRE
+  Display: 'Sát thương Chém'
+  DamageType: SHARP
+  BaseValue: 0
+  Formatting:
+    Additive: '+<value> Sát thương Chém'
+    Multiply: '+<value> Sát thương Chém'
+    Compound: 'x<value> Sát thương Chém'
+
+FIRE_RESISTANCE:
+  Enabled: false
+  Display: 'Kháng Hỏa'
+  Formatting:
+    Additive: '+<value> Kháng Hỏa'
+    Multiply: '+<value> Kháng Hỏa'
+    Compound: 'x<value> Kháng Hỏa'
+  Type: DAMAGE_MODIFIER
+  Triggers:
+    - DAMAGED
+  Conditions:
+    - (damageCause FIRE || damageCause FIRE_TICK)
+  ExecutionPoint: PRE
+  DamageFormula: 'd * (1 - v)'
+  MaxValue: 1
+  MinValue: 0
+
+SPEED:
+  Enabled: false
+  AlwaysActive: false
+  Type: STATIC
+  FormulaKey: 'SPD'
+  Formatting:
+    Additive: '+<value> Tốc độ'
+    Multiply: '+<value>% Tốc độ'
+    Compound: 'x<value>% Tốc độ'

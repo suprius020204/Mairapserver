@@ -1,0 +1,189 @@
+STEEL_INGOT:
+  base:
+    material: IRON_INGOT
+    name: '&fSteel Ingot'
+    disable-repairing: true
+    disable-crafting: true
+    lore:
+      - '&7Có thể sử dụng tại trạm chế tạo thép'
+      - '&7để chế tạo trang bị tiên tiến.'
+UNCOMMON_WEAPON_ESSENCE:
+  base:
+    material: BLAZE_POWDER
+    enchants:
+      unbreaking: 1
+    hide-enchants: true
+    lore:
+      - '&7Có thể sử dụng để chế tạo vật phẩm không phổ biến.'
+    name: '&eUncommon Weapon Essence'
+    disable-crafting: true
+    disable-smelting: true
+WITHER_ESSENCE:
+  base:
+    material: BLACK_DYE
+    name: '&8Wither Essence'
+    disable-crafting: true
+RARE_WEAPON_ESSENCE:
+  base:
+    material: BLAZE_POWDER
+    enchants:
+      unbreaking: 1
+    hide-enchants: true
+    lore:
+      - '&7Có thể sử dụng để chế tạo vật phẩm hiếm.'
+    name: '&eRare Weapon Essence'
+    disable-crafting: true
+    disable-smelting: true
+VERY_RARE_WEAPON_ESSENCE:
+  base:
+    material: BLAZE_POWDER
+    enchants:
+      unbreaking: 1
+    hide-enchants: true
+    lore:
+      - '&7Có thể sử dụng để chế tạo vật phẩm rất hiếm.'
+    name: '&eVery rare Weapon Essence'
+    disable-crafting: true
+    disable-smelting: true
+LEGENDARY_WEAPON_ESSENCE:
+  base:
+    material: BLAZE_POWDER
+    enchants:
+      unbreaking: 1
+    hide-enchants: true
+    lore:
+      - '&7Có thể sử dụng để chế tạo vật phẩm huyền thoại.'
+    name: '&eLegendary Weapon Essence'
+    disable-crafting: true
+    disable-smelting: true
+MYTHICAL_WEAPON_ESSENCE:
+  base:
+    material: BLAZE_POWDER
+    enchants:
+      unbreaking: 1
+    hide-enchants: true
+    lore:
+      - '&7Có thể sử dụng để chế tạo vật phẩm thần thoại.'
+    name: '&eMythical Weapon Essence'
+    disable-crafting: true
+    disable-smelting: true
+EPIC_WEAPON_ESSENCE:
+  base:
+    material: BLAZE_POWDER
+    enchants:
+      unbreaking: 1
+    hide-enchants: true
+    lore:
+      - '&7Có thể sử dụng để chế tạo vật phẩm sử thi.'
+    name: '&eEpic Weapon Essence'
+    disable-crafting: true
+    disable-smelting: true
+MAGICAL_WEAPON_ESSENCE:
+  base:
+    material: BLAZE_POWDER
+    enchants:
+      unbreaking: 1
+    hide-enchants: true
+    lore:
+      - '&7Có thể sử dụng để chế tạo vật phẩm ma thuật.'
+    name: '&eMagical Weapon Essence'
+    disable-crafting: true
+    disable-smelting: true
+UNIQUE_WEAPON_ESSENCE:
+  base:
+    material: BLAZE_POWDER
+    enchants:
+      unbreaking: 1
+    hide-enchants: true
+    lore:
+      - '&7Có thể sử dụng để chế tạo vật phẩm độc nhất.'
+    name: '&eUnique Weapon Essence'
+    disable-crafting: true
+    disable-smelting: true
+WEAPON_POWDER:
+  base:
+    material: GUNPOWDER
+    tier: TRASH
+    name: '&7Broken Weapon Powder'
+    lore:
+      - '&7Có thể sử dụng như thuốc súng thông thường.'
+      - '&7Nhận được khi phân tách một vật phẩm.'
+MAGIC_FRAGMENT:
+  base:
+    material: MAGENTA_DYE
+    disable-crafting: true
+    tier: RARE
+    name: '&8Magic Fragment'
+MAGIC_ESSENCE:
+  base:
+    material: BOOK
+    disable-crafting: true
+    tier: RARE
+    name: '&5Magic Essence'
+FIRE_ESSENCE:
+  base:
+    material: BLAZE_POWDER
+    disable-crafting: true
+    name: '&bFire Essence'
+    hide-enchants: true
+    enchants:
+      unbreaking: 1
+    crafting:
+      shaped: { }
+RARE_DIAMOND:
+  base:
+    material: DIAMOND
+    enchants:
+      unbreaking: 1
+    hide-enchants: true
+    disable-crafting: true
+    name: '&bRare Diamond'
+SILVER_COIN:
+  base:
+    material: IRON_NUGGET
+    name: '&fSilver Coin'
+    lore:
+      - '&7Một đồng bạc rất sáng bóng.'
+    enchants:
+      unbreaking: 1
+    hide-enchants: true
+    disable-crafting: true
+SILVER_INGOT:
+  base:
+    material: IRON_INGOT
+    name: '&fSilver Ingot'
+    lore:
+      - '&7Một thỏi bạc rất sáng bóng.'
+    enchants:
+      unbreaking: 1
+    hide-enchants: true
+    disable-crafting: true
+    crafting:
+      shaped:
+        '1':
+          - MATERIAL.SILVER_COIN MATERIAL.SILVER_COIN MATERIAL.SILVER_COIN
+          - MATERIAL.SILVER_COIN MATERIAL.SILVER_COIN MATERIAL.SILVER_COIN
+          - MATERIAL.SILVER_COIN MATERIAL.SILVER_COIN MATERIAL.SILVER_COIN
+RESTORATION_GEM:
+  base:
+    material: EMERALD
+    name: §a§lRestoration Gem
+    lore:
+      - §7Viên ngọc này có thể được sử dụng để sửa chữa vật phẩm ma thuật.
+    tier: UNCOMMON
+ITEM_UPGRADER:
+  base:
+    material: PAPER
+    name: §fUniversal Item Upgrader
+    lore:
+      - §7§oBản thiết kế này có thể nâng cấp bất kỳ vũ khí nào.
+    tier: RARE
+DARK_NETHERITE:
+  base:
+    material: NETHERITE_INGOT
+    name: §cDark Netherite
+    lore:
+      - §cNetherite, nhưng tối hơn.
+      - §eCó thể sử dụng trong bàn rèn
+      - §evới các vật phẩm netherite.
+    tier: RARE

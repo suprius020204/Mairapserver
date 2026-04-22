@@ -1,0 +1,19 @@
+MMO_ZombieDrops:
+  Drops:
+  - mmoitems{type=CONSUMABLE;id=ROCK} 1-3 0.4375
+  - mmoitems{type=MISCELLANEOUS;id=GOLD_COIN} 1-10 0.00125
+
+MMO_BlazeDrops:
+  Drops:
+  - mmoitems{type=MATERIAL;id=fire-essence} 1-2 0.07
+
+# Thêm một số bảng drop mẫu cho các loại vật phẩm khác
+MMO_RareSwords:
+  Drops:
+  - mmoitems{type=SWORD;id=CUTLASS} 1 0.05
+  - mmoitems{type=SWORD;id=FALCON_BLADE} 1 0.02
+
+MMO_Materials:
+  Drops:
+  - mmoitems{type=MATERIAL;id=RARE_DIAMOND} 1-2 0.05
+  - mmoitems{type=MATERIAL;id=fire-essence} 1 0.1

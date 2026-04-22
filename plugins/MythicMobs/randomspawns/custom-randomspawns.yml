@@ -1,0 +1,374 @@
+############################
+# OVERWORLD BIOME MOBS
+############################
+
+forest_bandit_spawn:
+  Action: ADD
+  Type: ForestBandit
+  Chance: 0.080
+  Priority: 5
+  Worlds: world
+  Biomes: FOREST,BIRCH_FOREST,FLOWER_FOREST,DARK_FOREST
+  Conditions:
+    - outside true
+  PointType: LAND
+
+taiga_stalker_spawn:
+  Action: ADD
+  Type: TaigaStalker
+  Chance: 0.075
+  Priority: 5
+  Worlds: world
+  Biomes: TAIGA,SNOWY_TAIGA,OLD_GROWTH_PINE_TAIGA,OLD_GROWTH_SPRUCE_TAIGA
+  Conditions:
+    - outside true
+  PointType: LAND
+
+plains_raider_spawn:
+  Action: ADD
+  Type: PlainsRaider
+  Chance: 0.070
+  Priority: 5
+  Worlds: world
+  Biomes: PLAINS,SUNFLOWER_PLAINS,MEADOW
+  Conditions:
+    - outside true
+  PointType: LAND
+
+swamp_rotter_spawn:
+  Action: ADD
+  Type: SwampRotter
+  Chance: 0.070
+  Priority: 5
+  Worlds: world
+  Biomes: SWAMP,MANGROVE_SWAMP
+  Conditions:
+    - outside true
+  PointType: LAND
+
+desert_crawler_spawn:
+  Action: ADD
+  Type: DesertCrawler
+  Chance: 0.072
+  Priority: 5
+  Worlds: world
+  Biomes: DESERT,BADLANDS,ERODED_BADLANDS,WOODED_BADLANDS
+  Conditions:
+    - outside true
+  PointType: LAND
+
+jungle_hunter_spawn:
+  Action: ADD
+  Type: JungleHunter
+  Chance: 0.078
+  Priority: 5
+  Worlds: world
+  Biomes: JUNGLE,BAMBOO_JUNGLE,SPARSE_JUNGLE
+  Conditions:
+    - outside true
+  PointType: LAND
+
+snow_drifter_spawn:
+  Action: ADD
+  Type: SnowDrifter
+  Chance: 0.070
+  Priority: 5
+  Worlds: world
+  Biomes: SNOWY_PLAINS,ICE_SPIKES,GROVE
+  Conditions:
+    - outside true
+  PointType: LAND
+
+mountain_brute_spawn:
+  Action: ADD
+  Type: MountainBrute
+  Chance: 0.065
+  Priority: 5
+  Worlds: world
+  Biomes: WINDSWEPT_HILLS,WINDSWEPT_GRAVELLY_HILLS,WINDSWEPT_FOREST,JAGGED_PEAKS,FROZEN_PEAKS,STONY_PEAKS
+  Conditions:
+    - outside true
+  PointType: LAND
+
+############################
+# ELITE MINI-BOSSES
+############################
+
+bandit_captain_spawn:
+  Action: ADD
+  Type: BanditCaptain
+  Chance: 0.0060
+  Priority: 30
+  Worlds: world
+  Biomes: FOREST,BIRCH_FOREST,PLAINS,FLOWER_FOREST
+  Conditions:
+    - outside true
+    - time 12000to23500
+  PointType: LAND
+
+forest_ent_spawn:
+  Action: ADD
+  Type: ForestEnt
+  Chance: 0.0045
+  Priority: 30
+  Worlds: world
+  Biomes: FOREST,DARK_FOREST,FLOWER_FOREST,BIRCH_FOREST
+  Conditions:
+    - outside true
+  PointType: LAND
+
+alpha_wolf_spawn:
+  Action: ADD
+  Type: AlphaWolf
+  Chance: 0.0050
+  Priority: 30
+  Worlds: world
+  Biomes: TAIGA,OLD_GROWTH_PINE_TAIGA,OLD_GROWTH_SPRUCE_TAIGA
+  Conditions:
+    - outside true
+    - time 13000to23000
+  PointType: LAND
+
+frost_fang_spawn:
+  Action: ADD
+  Type: FrostFang
+  Chance: 0.0050
+  Priority: 30
+  Worlds: world
+  Biomes: SNOWY_PLAINS,GROVE,FROZEN_PEAKS
+  Conditions:
+    - outside true
+  PointType: LAND
+
+storm_raider_spawn:
+  Action: ADD
+  Type: StormRaider
+  Chance: 0.0045
+  Priority: 30
+  Worlds: world
+  Biomes: PLAINS,MEADOW,WINDSWEPT_HILLS
+  Conditions:
+    - outside true
+  PointType: LAND
+
+sunscale_spawn:
+  Action: ADD
+  Type: Sunscale
+  Chance: 0.0045
+  Priority: 30
+  Worlds: world
+  Biomes: DESERT,BADLANDS,WOODED_BADLANDS
+  Conditions:
+    - outside true
+    - day true
+  PointType: LAND
+
+bog_witch_spawn:
+  Action: ADD
+  Type: BogWitch
+  Chance: 0.0055
+  Priority: 30
+  Worlds: world
+  Biomes: SWAMP,MANGROVE_SWAMP
+  Conditions:
+    - outside true
+    - time 13000to23500
+  PointType: LAND
+
+mire_titan_spawn:
+  Action: ADD
+  Type: MireTitan
+  Chance: 0.0035
+  Priority: 30
+  Worlds: world
+  Biomes: SWAMP,MANGROVE_SWAMP
+  Conditions:
+    - outside true
+  PointType: LAND
+
+sand_reaper_spawn:
+  Action: ADD
+  Type: SandReaper
+  Chance: 0.0045
+  Priority: 30
+  Worlds: world
+  Biomes: DESERT,ERODED_BADLANDS
+  Conditions:
+    - outside true
+    - time 13000to23500
+  PointType: LAND
+
+dune_stalker_spawn:
+  Action: ADD
+  Type: DuneStalker
+  Chance: 0.0048
+  Priority: 30
+  Worlds: world
+  Biomes: DESERT,BADLANDS
+  Conditions:
+    - outside true
+  PointType: LAND
+
+vine_beast_spawn:
+  Action: ADD
+  Type: VineBeast
+  Chance: 0.0048
+  Priority: 30
+  Worlds: world
+  Biomes: JUNGLE,BAMBOO_JUNGLE,SPARSE_JUNGLE
+  Conditions:
+    - outside true
+  PointType: LAND
+
+temple_guardian_spawn:
+  Action: ADD
+  Type: TempleGuardian
+  Chance: 0.0038
+  Priority: 30
+  Worlds: world
+  Biomes: JUNGLE,BAMBOO_JUNGLE
+  Conditions:
+    - outside true
+  PointType: LAND
+
+avalanche_yeti_spawn:
+  Action: ADD
+  Type: AvalancheYeti
+  Chance: 0.0038
+  Priority: 30
+  Worlds: world
+  Biomes: JAGGED_PEAKS,FROZEN_PEAKS,SNOWY_SLOPES,GROVE
+  Conditions:
+    - outside true
+  PointType: LAND
+
+stone_sentinel_spawn:
+  Action: ADD
+  Type: StoneSentinel
+  Chance: 0.0040
+  Priority: 30
+  Worlds: world
+  Biomes: STONY_PEAKS,WINDSWEPT_GRAVELLY_HILLS
+  Conditions:
+    - outside true
+  PointType: LAND
+
+grave_knight_spawn:
+  Action: ADD
+  Type: GraveKnight
+  Chance: 0.0038
+  Priority: 30
+  Worlds: world
+  Biomes: PLAINS,FOREST,TAIGA,SWAMP
+  Conditions:
+    - outside true
+    - time 14000to23500
+  PointType: LAND
+
+phantom_assassin_spawn:
+  Action: ADD
+  Type: PhantomAssassin
+  Chance: 0.0032
+  Priority: 30
+  Worlds: world
+  Biomes: DARK_FOREST,SWAMP,TAIGA
+  Conditions:
+    - outside true
+    - time 13000to23500
+  PointType: LAND
+
+############################
+# RARE BOSSES
+############################
+
+ember_lord_spawn:
+  Action: ADD
+  Type: EmberLord
+  Chance: 0.0010
+  Priority: 80
+  Worlds: world
+  Biomes: DESERT,BADLANDS,ERODED_BADLANDS
+  Conditions:
+    - outside true
+    - day true
+  PointType: LAND
+
+frost_tyrant_spawn:
+  Action: ADD
+  Type: FrostTyrant
+  Chance: 0.0010
+  Priority: 80
+  Worlds: world
+  Biomes: FROZEN_PEAKS,JAGGED_PEAKS,SNOWY_SLOPES,ICE_SPIKES
+  Conditions:
+    - outside true
+  PointType: LAND
+
+swamp_behemoth_spawn:
+  Action: ADD
+  Type: SwampBehemoth
+  Chance: 0.0009
+  Priority: 80
+  Worlds: world
+  Biomes: SWAMP,MANGROVE_SWAMP
+  Conditions:
+    - outside true
+    - time 13000to23500
+  PointType: LAND
+
+sand_wyrm_spawn:
+  Action: ADD
+  Type: SandWyrm
+  Chance: 0.0008
+  Priority: 80
+  Worlds: world
+  Biomes: DESERT,ERODED_BADLANDS
+  Conditions:
+    - outside true
+  PointType: LAND
+
+jungle_colossus_spawn:
+  Action: ADD
+  Type: JungleColossus
+  Chance: 0.0009
+  Priority: 80
+  Worlds: world
+  Biomes: JUNGLE,BAMBOO_JUNGLE
+  Conditions:
+    - outside true
+  PointType: LAND
+
+peak_titan_spawn:
+  Action: ADD
+  Type: PeakTitan
+  Chance: 0.0008
+  Priority: 80
+  Worlds: world
+  Biomes: STONY_PEAKS,JAGGED_PEAKS,WINDSWEPT_HILLS
+  Conditions:
+    - outside true
+  PointType: LAND
+
+moonfang_spawn:
+  Action: ADD
+  Type: Moonfang
+  Chance: 0.0010
+  Priority: 80
+  Worlds: world
+  Biomes: FOREST,DARK_FOREST,TAIGA
+  Conditions:
+    - outside true
+    - time 15000to23500
+  PointType: LAND
+
+fallen_champion_spawn:
+  Action: ADD
+  Type: FallenChampion
+  Chance: 0.0007
+  Priority: 80
+  Worlds: world
+  Biomes: PLAINS,MEADOW,FOREST,TAIGA
+  Conditions:
+    - outside true
+    - time 13000to23500
+  PointType: LAND

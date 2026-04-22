@@ -1,0 +1,154 @@
+# Item sets let you create links betweens the different items you create.
+# By wearing multiple items from the same set, the player will benefit from
+# set bonuses which incites him to use items from the same type.
+# This is a very powerful system for RPG items.
+#
+# You can also use potion effects as set bonuses, e.g
+# - "potion-speed: 2" gives permanent Speed II
+# - "potion-increase_damage: 3" gives permanent Strength III
+# https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html
+#
+# You may also add abilities as full set bonuses. The ability ID
+# must start with 'ability-' but it is only used as reference.
+# You can configure the ability cast mode, type & modifiers as usual.
+
+
+ARCANE:
+    name: '&2Arcane Set'
+    bonuses:
+        '3':
+            magic-damage: 20
+        '4':
+            max-mana: 30
+            potion-speed: 1
+    lore-tag:
+    - '&7Thưởng bộ Arcane:'
+    - '&8[3] +20% Sát thương phép'
+    - '&8[4] 30 Mana tối đa'
+    - '&8[4] Tốc độ I vĩnh viễn'
+
+STEEL:
+    name: '&8Steel Set'
+    bonuses:
+        '3':
+            damage-reduction: 5
+        '4':
+            damage-reduction: 5
+    lore-tag:
+    - '&7Thưởng bộ Steel:'
+    - '&8[3] +5% Giảm sát thương'
+    - '&8[4] +10% Giảm sát thương'
+
+GINGERBREAD:
+    name: '&cGingerbread Set'
+    bonuses:
+        '4':
+            damage-reduction: 6
+            potion-jump: 3
+    lore-tag:
+    - '&7Thưởng bộ Gingerbread:'
+    - '&8[4] +5% Giảm sát thương'
+    - '&8[4] Nhảy Cao III vĩnh viễn'
+
+DRAGON:
+    name: '&5Dragon Set'
+    bonuses:
+        '4':
+            ability-1:
+                type: MAGICAL_SHIELD
+                cooldown: 10
+                duration: 5
+                power: 60
+                radius: 5
+                mode: WHEN_HIT
+    lore-tag:
+        - '&3Thưởng đủ bộ Dragon:'
+        - '&7Khi kẻ thù tấn công bạn, một &bkhiên'
+        - '&bma thuật&7 sẽ xuất hiện, bảo vệ'
+        - '&7bạn khỏi &c60%&7 mọi sát thương trong'
+        - '&c5s&7. &7&oHồi chiêu 10s.'
+PSYCHIC:
+    name: '&dPsychic'
+    bonuses:
+        '2':
+            ability-1:
+                type: TELEKINESY
+                duration: 8.0
+                cooldown: 12.0
+                knockback: 2.0
+                mode: RIGHT_CLICK
+            ability-2:
+                type: BLINK
+                cooldown: 8.0
+                range: 60
+                mode: SHIFT_RIGHT_CLICK
+    lore-tag:
+        - '&dPsychic:'
+        - '&7Khi trang bị &dControl Devices&7 và'
+        - '&7cầm &fThin Transparent Gloves&7, bạn'
+        - '&7có thể dùng siêu năng lực lên thực thể bằng'
+        - '&7&3chuột phải&7 và dịch chuyển đến khối'
+        - '&7bạn đang nhìn bằng &3shift+chuột phải&7.'
+        - '&8&oThật là...'
+UNDEADSLAYER:
+    name: '&4&l&k||| &4> &c&lUndead Slayer Set'
+    bonuses:
+        '4':
+            pve-damage: 10
+        '5':
+            undead-damage: 15
+    lore-tag:
+        - '&4&l&k||| &4> &c&lUndead Slayer Set'
+        - '&7Mặc đủ &cbộ giáp&7 sẽ cho bạn &c+10%&7 sát thương PvE.'
+        - '&7Sử dụng vũ khí &cundead slayer&7 sẽ cho thêm'
+        - '&c+15% &7sát thương lên xác sống.'
+SPELLCASTER:
+    name: '&dSpellcaster Set'
+    bonuses:
+        '3':
+            max-mana: 10
+        '4':
+            magic-damage: 25
+        '5' :
+            potion-speed: 1
+    lore-tag:
+        - '&dThưởng bộ Spellcaster:'
+        - '&3[3] +10 Mana tối đa'
+        - '&3[4] +25% Sát thương phép'
+        - '&3Nếu bạn cầm Spellcaster Wand&7,'
+        - '&7&bTốc độ I vĩnh viễn&7.'
+
+OMNIELEMENTAL:
+    name: '&eOmnielemental Set'
+    bonuses:
+        '4':
+            water-defense: 100
+            fire-defense: 100
+            wind-defense: 100
+            earth-defense: 100
+        '5':
+            ice-defense: 100
+            thunder-defense: 100
+        '6':
+            lightness-defense: 100
+            darkness-defense: 100
+    lore-tag:
+        - '&eThưởng bộ Omnielemental:'
+        - '&7[4] Bảo vệ bạn khỏi &cLửa&7, &3Nước&7, Gió và &2Đất.'
+        - '&7[5] Bảo vệ bạn khỏi cả &bBăng&7 và &eSét&7.'
+        - '&7[6] Bảo vệ bạn khỏi &fÁnh sáng&7 và &8Bóng tối&7.'
+
+# Not used by default
+HATRED:
+    name: '&cHatred Set'
+    bonuses:
+        '2':
+            damage-reduction: 6
+            ability-1:
+                type: LIFE_ENDER
+                cooldown: 30
+                mode: ATTACK
+    lore-tag:
+        - '&7Thưởng bộ Hatred:'
+        - '&8[2] -6% Sát thương nhận vào'
+        - '&8[2] Triệu hồi một thiên thạch lửa tàn phá khi đánh trúng.'

@@ -1,0 +1,15 @@
+THUNDER_BLESSING:
+  base:
+    material: BIRCH_SAPLING
+    disable-interaction: true
+    name: §bThunder's Blessing
+    attack-damage: 3.0
+    weapon-damage: 10.0
+    skill-damage: 50.0
+    tier: EPIC
+    perm-effects:
+      SPEED: 1.0
+    lore:
+      - §bBùa hộ mệnh này, khi cầm ở tay phụ,
+      - §bcho phép người dùng tăng cường đáng kể
+      - §bsát thương kỹ năng. §3Nó cũng cho Tốc độ I.

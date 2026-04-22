@@ -1,0 +1,23 @@
+cast-mode:
+  cast: Thi triển
+  shoot-bow: Bắn cung
+  shoot-trident: Bắn lao
+  sneak: Trốn
+  shift-left-click: Shift + Click trái
+  arrow-tick: Mũi tên theo tick
+  timer: Bộ hẹn giờ
+  death: Chết
+  trident-land: Lao chạm đất
+  arrow-land: Mũi tên chạm đất
+  trident-tick: Lao theo tick
+  kill-entity: Tiêu diệt mục tiêu
+  right-click: Click phải
+  attack: Tấn công
+  arrow-hit: Mũi tên trúng
+  login: Đăng nhập
+  api: API
+  damaged: Bị thương
+  left-click: Click trái
+  trident-hit: Lao trúng
+  damaged-by-entity: Bị tấn công bởi thực thể
+  shift-right-click: Shift + Click phải

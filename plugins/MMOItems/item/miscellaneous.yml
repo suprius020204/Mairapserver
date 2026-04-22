@@ -1,0 +1,52 @@
+GOLD_COIN:
+  base:
+    material: GOLD_NUGGET
+    name: '&fGold Coin'
+    lore:
+    - '&7Một đồng tiền vàng rất sáng bóng.'
+    enchants:
+      unbreaking: 1
+    hide-enchants: true
+    disable-crafting: true
+HUMAN_SOUL:
+  base:
+    material: PHANTOM_MEMBRANE
+    disable-repairing: false
+    disable-enchanting: false
+    hide-enchants: true
+    enchants:
+      unbreaking: 1
+    name: '&6Human Soul'
+    disable-crafting: true
+    lore:
+    - '&7&oBạn nghe thấy tiếng la hét của'
+    - '&7&okẻ thù... hoặc bạn bè của mình.'
+MYSTERIOUS_PEARL:
+  base:
+    material: ENDER_PEARL
+    enchants:
+      luck_of_the_sea: 1.0
+    hide-enchants: true
+    name: §9Mysterious Pearl
+    lore:
+      - §7§oAi biết được nó có thể che giấu những bí mật gì...
+      - §3Không thể xếp chồng.
+    unstackable: true
+    tier: RARE
+LEVEL_1_KEY:
+  base:
+    material: SHEARS
+    name: §3§nLevel 1§3 Key
+    lore:
+      - §7Cung cấp quyền §cmmoitems.key§7 khi
+      - §7cầm.
+    granted-permissions:
+      - mmoitems.key
+    tier: UNIQUE
+    unstackable: true
+    disable-interaction: true
+    disable-repairing: true
+    disable-enchanting: true
+    disable-smelting: true
+    disable-smithing: true
+    unbreakable: true

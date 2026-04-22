@@ -1,0 +1,56 @@
+steelforge:
+  command: /steelforge
+  type: RUN_CONSOLE
+  runcmd:
+    - '/mi stations open steel-crafting-station $player'
+  permission-required: true
+  permission-node: custom.station.steel
+  permission-error: '&cTuoi gi ma doi dung Steel Forge.'
+  registered: true
+
+steelstation:
+  command: /steelstation
+  type: ALIAS
+  alias: /steelforge
+  permission-required: true
+  permission-node: custom.station.steel
+  permission-error: '&cTuoi gi ma doi dung Steel Forge.'
+  registered: true
+
+arcaneforge:
+  command: /arcaneforge
+  type: RUN_CONSOLE
+  runcmd:
+    - '/mi stations open arcane-forge $player'
+  permission-required: true
+  permission-node: custom.station.arcane
+  permission-error: '&cTuoi gi ma doi dung Arcane Forge.'
+  registered: true
+
+aforge:
+  command: /aforge
+  type: ALIAS
+  alias: /arcaneforge
+  permission-required: true
+  permission-node: custom.station.arcane
+  permission-error: '&cTuoi gi ma doi dung Arcane Forge.'
+  registered: true
+
+mythicalforge:
+  command: /mythicalforge
+  type: RUN_CONSOLE
+  runcmd:
+    - '/mi stations open mythical-forge $player'
+  permission-required: true
+  permission-node: custom.station.mythical
+  permission-error: '&cTuoi gi ma doi dung Mythical Forge.'
+  registered: true
+
+mforge:
+  command: /mforge
+  type: ALIAS
+  alias: /mythicalforge
+  permission-required: true
+  permission-node: custom.station.mythical
+  permission-error: '&cTuoi gi ma doi dung Mythical Forge.'
+  registered: true

@@ -1,0 +1,781 @@
+############################
+# 8 BIOME MOBS
+############################
+
+ForestBandit:
+  Type: ZOMBIE
+  Display: '&aTướng Cướp Rừng'
+  Health: 40
+  Damage: 6
+  Armor: 2
+  Equipment:
+    - IRON_SWORD HAND
+    - LEATHER_HELMET HEAD
+    - LEATHER_CHESTPLATE CHEST
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.30
+    FollowRange: 28
+    PreventOtherDrops: true
+    PreventSunburn: false
+  Drops:
+    - BanditDrops
+  Skills:
+    - skill{s=BanditRush} @target ~onTimer:100
+
+TaigaStalker:
+  Type: STRAY
+  Display: '&7Kẻ Rình Rập Taiga'
+  Health: 36
+  Damage: 6
+  Armor: 1
+  Equipment:
+    - BOW HAND
+    - LEATHER_HELMET HEAD
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.27
+    FollowRange: 30
+    PreventOtherDrops: true
+  Drops:
+    - ArcherDrops
+  Skills:
+    - potion{type=SLOW;duration=40;level=1} @target ~onShoot
+
+PlainsRaider:
+  Type: HUSK
+  Display: '&eKẻ Cướp Đồng Bằng'
+  Health: 42
+  Damage: 7
+  Armor: 2
+  Equipment:
+    - STONE_AXE HAND
+    - CHAINMAIL_HELMET HEAD
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.31
+    FollowRange: 28
+    PreventOtherDrops: true
+  Drops:
+    - BanditDrops
+  Skills:
+    - skill{s=BanditRush} @target ~onTimer:90
+
+SwampRotter:
+  Type: ZOMBIE
+  Display: '&2Thây Ma Đầm Lầy'
+  Health: 38
+  Damage: 6
+  Armor: 2
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.28
+    FollowRange: 28
+    PreventOtherDrops: true
+  Drops:
+    - RotterDrops
+    - MMO_ZombieDrops
+  Skills:
+    - potion{type=POISON;duration=50;level=1} @target ~onAttack
+
+DesertCrawler:
+  Type: SPIDER
+  Display: '&6Bọ Cạp Sa Mạc'
+  Health: 34
+  Damage: 7
+  Armor: 1
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.35
+    FollowRange: 30
+    PreventOtherDrops: true
+  Drops:
+    - CrawlerDrops
+  Skills:
+    - potion{type=HUNGER;duration=80;level=1} @target ~onAttack
+
+JungleHunter:
+  Type: SKELETON
+  Display: '&aThợ Săn Rừng Rậm'
+  Health: 38
+  Damage: 7
+  Armor: 1
+  Equipment:
+    - BOW HAND
+    - LEATHER_BOOTS FEET
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.29
+    FollowRange: 32
+    PreventOtherDrops: true
+  Drops:
+    - ArcherDrops
+  Skills:
+    - potion{type=POISON;duration=40;level=1} @target ~onShoot
+
+SnowDrifter:
+  Type: STRAY
+  Display: '&bKẻ Lang Thang Tuyết'
+  Health: 40
+  Damage: 6
+  Armor: 2
+  Equipment:
+    - BOW HAND
+    - CHAINMAIL_CHESTPLATE CHEST
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.27
+    FollowRange: 32
+    PreventOtherDrops: true
+  Drops:
+    - FrostMobDrops
+  Skills:
+    - potion{type=SLOW;duration=60;level=1} @target ~onShoot
+
+MountainBrute:
+  Type: ZOMBIFIED_PIGLIN
+  Display: '&8Quái Nhân Núi'
+  Health: 50
+  Damage: 8
+  Armor: 3
+  Equipment:
+    - IRON_AXE HAND
+    - IRON_HELMET HEAD
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.30
+    FollowRange: 28
+    PreventOtherDrops: true
+  Drops:
+    - BruteDrops
+  Skills:
+    - skill{s=BanditRush} @target ~onTimer:120
+
+############################
+# 16 ELITE MINI-BOSSES
+############################
+
+BanditCaptain:
+  Type: ZOMBIE
+  Display: '&6&lThủ Lĩnh Tướng Cướp'
+  Health: 120
+  Damage: 10
+  Armor: 5
+  BossBar:
+    Enabled: true
+    Title: '&6Thủ Lĩnh Tướng Cướp'
+    Range: 24
+    Color: YELLOW
+    Style: SEGMENTED_10
+  Equipment:
+    - IRON_SWORD HAND
+    - IRON_HELMET HEAD
+    - CHAINMAIL_CHESTPLATE CHEST
+    - CHAINMAIL_LEGGINGS LEGS
+    - IRON_BOOTS FEET
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.33
+    FollowRange: 34
+    KnockbackResistance: 0.4
+    PreventOtherDrops: true
+  Drops:
+    - EliteBanditDrops
+  Skills:
+    - skill{s=BanditRush} @target ~onTimer:70
+    - skill{s=Shockwave} @self ~onTimer:120
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+ForestEnt:
+  Type: IRON_GOLEM
+  Display: '&2&lNgười Cây Rừng Rậm'
+  Health: 150
+  Damage: 11
+  Armor: 6
+  BossBar:
+    Enabled: true
+    Title: '&2Người Cây Rừng Rậm'
+    Range: 24
+    Color: GREEN
+    Style: SEGMENTED_10
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.24
+    FollowRange: 30
+    KnockbackResistance: 0.8
+    PreventOtherDrops: true
+  Drops:
+    - EntDrops
+  Skills:
+    - skill{s=RootSlam} @target ~onTimer:100
+    - skill{s=NaturePulse} @self ~onTimer:140
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+AlphaWolf:
+  Type: WOLF
+  Display: '&7&lSói Đầu Đàn'
+  Health: 100
+  Damage: 10
+  Armor: 3
+  BossBar:
+    Enabled: true
+    Title: '&7Sói Đầu Đàn'
+    Range: 22
+    Color: WHITE
+    Style: SEGMENTED_10
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.40
+    FollowRange: 36
+    PreventOtherDrops: true
+  Drops:
+    - WolfDrops
+  Skills:
+    - skill{s=HowlBuff} @self ~onTimer:120
+    - skill{s=PounceStrike} @target ~onTimer:80
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+FrostFang:
+  Type: POLAR_BEAR
+  Display: '&b&lNanh Băng'
+  Health: 130
+  Damage: 11
+  Armor: 4
+  BossBar:
+    Enabled: true
+    Title: '&bNanh Băng'
+    Range: 24
+    Color: BLUE
+    Style: SEGMENTED_10
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.31
+    FollowRange: 30
+    PreventOtherDrops: true
+  Drops:
+    - FrostDrops
+  Skills:
+    - skill{s=IceNova} @self ~onTimer:120
+    - skill{s=PounceStrike} @target ~onTimer:90
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+StormRaider:
+  Type: SKELETON
+  Display: '&e&lKẻ Cướp Bão Tố'
+  Health: 110
+  Damage: 9
+  Armor: 3
+  BossBar:
+    Enabled: true
+    Title: '&eKẻ Cướp Bão Tố'
+    Range: 24
+    Color: YELLOW
+    Style: SEGMENTED_10
+  Equipment:
+    - BOW HAND
+    - CHAINMAIL_HELMET HEAD
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.28
+    FollowRange: 35
+    PreventOtherDrops: true
+  Drops:
+    - ArcherEliteDrops
+  Skills:
+    - skill{s=LightningShot} @target ~onShoot
+    - skill{s=WindStep} @self ~onTimer:100
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+Sunscale:
+  Type: HUSK
+  Display: '&6&lVảy Mặt Trời'
+  Health: 120
+  Damage: 10
+  Armor: 4
+  BossBar:
+    Enabled: true
+    Title: '&6Vảy Mặt Trời'
+    Range: 24
+    Color: YELLOW
+    Style: SEGMENTED_10
+  Equipment:
+    - GOLDEN_SWORD HAND
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.32
+    FollowRange: 30
+    PreventOtherDrops: true
+  Drops:
+    - DesertEliteDrops
+  Skills:
+    - skill{s=FlameBurst} @target ~onAttack
+    - skill{s=HeatWave} @self ~onTimer:120
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+BogWitch:
+  Type: WITCH
+  Display: '&5&lPhù Thủy Đầm Lầy'
+  Health: 100
+  Damage: 8
+  Armor: 2
+  BossBar:
+    Enabled: true
+    Title: '&5Phù Thủy Đầm Lầy'
+    Range: 24
+    Color: PURPLE
+    Style: SEGMENTED_10
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.27
+    FollowRange: 30
+    PreventOtherDrops: true
+  Drops:
+    - WitchDrops
+  Skills:
+    - skill{s=PoisonCloud} @target ~onTimer:100
+    - skill{s=DarkBolt} @target ~onTimer:70
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+MireTitan:
+  Type: SLIME
+  Display: '&2&lKhổng Lồ Bùn Lầy'
+  Health: 160
+  Damage: 10
+  Armor: 5
+  BossBar:
+    Enabled: true
+    Title: '&2Khổng Lồ Bùn Lầy'
+    Range: 24
+    Color: GREEN
+    Style: SEGMENTED_10
+  Options:
+    AlwaysShowName: true
+    Size: 6
+    MovementSpeed: 0.25
+    PreventOtherDrops: true
+  Drops:
+    - SlimeEliteDrops
+  Skills:
+    - skill{s=ToxicSlam} @self ~onTimer:100
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+SandReaper:
+  Type: WITHER_SKELETON
+  Display: '&6&lTử Thần Cát'
+  Health: 130
+  Damage: 11
+  Armor: 4
+  BossBar:
+    Enabled: true
+    Title: '&6Tử Thần Cát'
+    Range: 24
+    Color: YELLOW
+    Style: SEGMENTED_10
+  Equipment:
+    - STONE_SWORD HAND
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.33
+    FollowRange: 32
+    PreventOtherDrops: true
+  Drops:
+    - DesertEliteDrops
+  Skills:
+    - skill{s=SandBurst} @target ~onTimer:90
+    - skill{s=WitherCut} @target ~onAttack
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+DuneStalker:
+  Type: SPIDER
+  Display: '&e&lKẻ Theo Dõi Cồn Cát'
+  Health: 95
+  Damage: 10
+  Armor: 2
+  BossBar:
+    Enabled: true
+    Title: '&eKẻ Theo Dõi Cồn Cát'
+    Range: 22
+    Color: YELLOW
+    Style: SEGMENTED_10
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.40
+    FollowRange: 36
+    PreventOtherDrops: true
+  Drops:
+    - CrawlerEliteDrops
+  Skills:
+    - skill{s=BurrowStrike} @target ~onTimer:80
+    - potion{type=BLINDNESS;duration=30;level=1} @target ~onAttack
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+VineBeast:
+  Type: CREEPER
+  Display: '&2&lQuái Vật Dây Leo'
+  Health: 115
+  Damage: 10
+  Armor: 3
+  BossBar:
+    Enabled: true
+    Title: '&2Quái Vật Dây Leo'
+    Range: 24
+    Color: GREEN
+    Style: SEGMENTED_10
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.30
+    FollowRange: 30
+    PreventOtherDrops: true
+    ExplosionRadius: 0
+  Drops:
+    - JungleEliteDrops
+  Skills:
+    - skill{s=VineTrap} @target ~onTimer:100
+    - skill{s=NaturePulse} @self ~onTimer:130
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+TempleGuardian:
+  Type: IRON_GOLEM
+  Display: '&6&lVệ Binh Đền Thờ'
+  Health: 170
+  Damage: 12
+  Armor: 7
+  BossBar:
+    Enabled: true
+    Title: '&6Vệ Binh Đền Thờ'
+    Range: 24
+    Color: YELLOW
+    Style: SEGMENTED_10
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.25
+    FollowRange: 28
+    KnockbackResistance: 0.8
+    PreventOtherDrops: true
+  Drops:
+    - GuardianDrops
+  Skills:
+    - skill{s=Shockwave} @self ~onTimer:110
+    - skill{s=RootSlam} @target ~onTimer:80
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+AvalancheYeti:
+  Type: POLAR_BEAR
+  Display: '&f&lYeti Tuyết Lở'
+  Health: 180
+  Damage: 12
+  Armor: 5
+  BossBar:
+    Enabled: true
+    Title: '&fYeti Tuyết Lở'
+    Range: 24
+    Color: WHITE
+    Style: SEGMENTED_10
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.30
+    FollowRange: 30
+    PreventOtherDrops: true
+  Drops:
+    - YetiDrops
+  Skills:
+    - skill{s=IceNova} @self ~onTimer:100
+    - skill{s=Shockwave} @self ~onTimer:140
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+StoneSentinel:
+  Type: IRON_GOLEM
+  Display: '&8&lLính Gác Đá'
+  Health: 190
+  Damage: 12
+  Armor: 8
+  BossBar:
+    Enabled: true
+    Title: '&8Lính Gác Đá'
+    Range: 24
+    Color: WHITE
+    Style: SEGMENTED_10
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.22
+    FollowRange: 28
+    KnockbackResistance: 1
+    PreventOtherDrops: true
+  Drops:
+    - StoneDrops
+  Skills:
+    - skill{s=RockCrash} @target ~onTimer:90
+    - skill{s=Shockwave} @self ~onTimer:120
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+GraveKnight:
+  Type: WITHER_SKELETON
+  Display: '&8&lHiệp Sĩ Mộ Phần'
+  Health: 140
+  Damage: 11
+  Armor: 5
+  BossBar:
+    Enabled: true
+    Title: '&8Hiệp Sĩ Mộ Phần'
+    Range: 24
+    Color: PURPLE
+    Style: SEGMENTED_10
+  Equipment:
+    - IRON_SWORD HAND
+    - IRON_HELMET HEAD
+    - IRON_CHESTPLATE CHEST
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.31
+    FollowRange: 32
+    PreventOtherDrops: true
+  Drops:
+    - KnightDrops
+  Skills:
+    - skill{s=DarkBolt} @target ~onTimer:70
+    - skill{s=WitherCut} @target ~onAttack
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+PhantomAssassin:
+  Type: VINDICATOR
+  Display: '&5&lSát Thủ Bóng Ma'
+  Health: 120
+  Damage: 12
+  Armor: 3
+  BossBar:
+    Enabled: true
+    Title: '&5Sát Thủ Bóng Ma'
+    Range: 24
+    Color: PURPLE
+    Style: SEGMENTED_10
+  Equipment:
+    - IRON_AXE HAND
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.36
+    FollowRange: 36
+    PreventOtherDrops: true
+  Drops:
+    - AssassinDrops
+  Skills:
+    - skill{s=ShadowStep} @target ~onTimer:80
+    - skill{s=PounceStrike} @target ~onTimer:120
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+############################
+# 8 RARE BOSSES
+############################
+
+EmberLord:
+  Type: BLAZE
+  Display: '&c&lChúa Tể Than Hồng'
+  Health: 320
+  Damage: 13
+  Armor: 6
+  BossBar:
+    Enabled: true
+    Title: '&cChúa Tể Than Hồng'
+    Range: 35
+    Color: RED
+    Style: SEGMENTED_10
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.30
+    FollowRange: 40
+    PreventOtherDrops: true
+    KnockbackResistance: 0.7
+  Drops:
+    - EmberLordDrops
+  Skills:
+    - skill{s=FireAura} @self ~onTimer:50
+    - skill{s=FlameBurst} @target ~onAttack
+    - skill{s=MeteorCall} @target ~onTimer:120
+    - skill{s=FirePhase2} @self ~onDamaged <50%
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+FrostTyrant:
+  Type: STRAY
+  Display: '&b&lBạo Chúa Băng Giá'
+  Health: 300
+  Damage: 12
+  Armor: 5
+  BossBar:
+    Enabled: true
+    Title: '&bBạo Chúa Băng Giá'
+    Range: 35
+    Color: BLUE
+    Style: SEGMENTED_10
+  Equipment:
+    - BOW HAND
+    - DIAMOND_HELMET HEAD
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.29
+    FollowRange: 42
+    PreventOtherDrops: true
+  Drops:
+    - FrostTyrantDrops
+  Skills:
+    - skill{s=IceNova} @self ~onTimer:80
+    - skill{s=FreezeShot} @target ~onShoot
+    - skill{s=BlizzardField} @self ~onTimer:140
+    - skill{s=IcePhase2} @self ~onDamaged <50%
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+SwampBehemoth:
+  Type: RAVAGER
+  Display: '&2&lCự Thú Đầm Lầy'
+  Health: 380
+  Damage: 14
+  Armor: 7
+  BossBar:
+    Enabled: true
+    Title: '&2Cự Thú Đầm Lầy'
+    Range: 35
+    Color: GREEN
+    Style: SEGMENTED_10
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.29
+    FollowRange: 34
+    KnockbackResistance: 0.8
+    PreventOtherDrops: true
+  Drops:
+    - SwampBossDrops
+  Skills:
+    - skill{s=ToxicSlam} @self ~onTimer:90
+    - skill{s=PoisonCloud} @target ~onTimer:120
+    - skill{s=SummonRotters} @self ~onDamaged <45%
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+SandWyrm:
+  Type: HUSK
+  Display: '&6&lRồng Cát'
+  Health: 340
+  Damage: 14
+  Armor: 5
+  BossBar:
+    Enabled: true
+    Title: '&6Rồng Cát'
+    Range: 35
+    Color: YELLOW
+    Style: SEGMENTED_10
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.34
+    FollowRange: 40
+    PreventOtherDrops: true
+  Drops:
+    - SandWyrmDrops
+  Skills:
+    - skill{s=SandBurst} @target ~onTimer:80
+    - skill{s=BurrowStrike} @target ~onTimer:120
+    - skill{s=HeatWave} @self ~onTimer:150
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+JungleColossus:
+  Type: IRON_GOLEM
+  Display: '&a&lKhổng Lồ Rừng Xanh'
+  Health: 400
+  Damage: 15
+  Armor: 8
+  BossBar:
+    Enabled: true
+    Title: '&aKhổng Lồ Rừng Xanh'
+    Range: 35
+    Color: GREEN
+    Style: SEGMENTED_10
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.27
+    FollowRange: 32
+    KnockbackResistance: 0.9
+    PreventOtherDrops: true
+  Drops:
+    - JungleBossDrops
+  Skills:
+    - skill{s=VineTrap} @target ~onTimer:80
+    - skill{s=NaturePulse} @self ~onTimer:120
+    - skill{s=RootSlam} @target ~onTimer:100
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+PeakTitan:
+  Type: IRON_GOLEM
+  Display: '&f&lTitan Đỉnh Núi'
+  Health: 420
+  Damage: 15
+  Armor: 9
+  BossBar:
+    Enabled: true
+    Title: '&fTitan Đỉnh Núi'
+    Range: 35
+    Color: WHITE
+    Style: SEGMENTED_10
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.24
+    FollowRange: 34
+    KnockbackResistance: 1
+    PreventOtherDrops: true
+  Drops:
+    - PeakTitanDrops
+  Skills:
+    - skill{s=RockCrash} @target ~onTimer:80
+    - skill{s=Shockwave} @self ~onTimer:110
+    - skill{s=StoneSkin} @self ~onDamaged <50%
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+Moonfang:
+  Type: WOLF
+  Display: '&7&lNanh Trăng'
+  Health: 290
+  Damage: 14
+  Armor: 4
+  BossBar:
+    Enabled: true
+    Title: '&7Nanh Trăng'
+    Range: 35
+    Color: WHITE
+    Style: SEGMENTED_10
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.42
+    FollowRange: 42
+    PreventOtherDrops: true
+  Drops:
+    - MoonfangDrops
+  Skills:
+    - skill{s=HowlBuff} @self ~onTimer:100
+    - skill{s=PounceStrike} @target ~onTimer:60
+    - skill{s=SummonWolves} @self ~onDamaged <50%
+    - skill{s=BossSpawnEffect} @self ~onSpawn
+
+FallenChampion:
+  Type: WITHER_SKELETON
+  Display: '&5&lChiến Binh Sa Ngã'
+  Health: 360
+  Damage: 15
+  Armor: 7
+  BossBar:
+    Enabled: true
+    Title: '&5Chiến Binh Sa Ngã'
+    Range: 35
+    Color: PURPLE
+    Style: SEGMENTED_10
+  Equipment:
+    - DIAMOND_SWORD HAND
+    - DIAMOND_HELMET HEAD
+    - DIAMOND_CHESTPLATE CHEST
+  Options:
+    AlwaysShowName: true
+    MovementSpeed: 0.33
+    FollowRange: 36
+    PreventOtherDrops: true
+  Drops:
+    - FallenChampionDrops
+  Skills:
+    - skill{s=DarkBolt} @target ~onTimer:60
+    - skill{s=WitherCut} @target ~onAttack
+    - skill{s=ShadowStep} @target ~onTimer:90
+    - skill{s=DeathPhase} @self ~onDamaged <45%
+    - skill{s=BossSpawnEffect} @self ~onSpawnEffect} @self ~onSpawn

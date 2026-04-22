@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>pl.syntaxdevteam</groupId>
+  <artifactId>messageHandler-paper</artifactId>
+  <version>1.0.0</version>
+  <name>MessageHandler-Paper</name>
+  <description>MessageHandler implementation for Paper and Folia servers.</description>
+  <url>https://github.com/SyntaxDevTeam/MessageHandler</url>
+  <licenses>
+    <license>
+      <name>MIT License</name>
+      <url>https://opensource.org/licenses/MIT</url>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <id>WieszczY85</id>
+      <name>WieszczY</name>
+    </developer>
+  </developers>
+</project>

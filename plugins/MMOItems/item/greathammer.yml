@@ -1,0 +1,36 @@
+UNRELIABLE_HAMMER:
+  base:
+    material: DIAMOND_AXE
+    name: §3Unreliable Greathammer
+    required-level: 10.0
+    tier: UNCOMMON
+    lore:
+      - §7Cây búa này có chỉ số rất ngẫu nhiên
+      - §7nó có thể có §cđộ bền rất thấp§7 hoặc
+      - §7§crất cao§7! Nó sẽ §cvỡ§7 nếu
+      - §7chạm mức không.
+      - §7Nếu được nâng cấp, nó sẽ bị §chạ cấp§7
+      - §7thay vì vậy.
+    max-durability:
+      base: 150.0
+      spread: 0.8
+      max-spread: 0.9
+    attack-damage:
+      base: 14.0
+      scale: 0.08
+      spread: 0.1
+      max-spread: 0.2
+    attack-speed: 1.4
+    critical-strike-chance:
+      base: 12.0
+      spread: 0.05
+      max-spread: 0.09
+    critical-strike-power:
+      base: 10.0
+      spread: 0.05
+      max-spread: 0.09
+    blunt-power: 3.0
+    blunt-rating: 30.0
+    will-break: true
+    break-downgrade: true
+    durability-bar: true
